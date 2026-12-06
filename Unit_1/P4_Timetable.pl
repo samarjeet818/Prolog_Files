@@ -1,5 +1,3 @@
-% Faculty, subjects, classrooms, and timetable facts.
-
 faculty(prof_sharma).
 faculty(prof_mehta).
 faculty(prof_khan).
@@ -25,8 +23,3 @@ timetable(Subject, Faculty, Day, Hour, Room) :-
     teaches(Faculty, Subject),
     time_slot(Subject, Day, Hour),
     classroom(Subject, Room).
-
-% Example queries:
-% ?- timetable(Subject, Faculty, Day, Hour, Room).
-% ?- classroom(machine_learning, Room).
-% ?- teaches(Faculty, prolog).

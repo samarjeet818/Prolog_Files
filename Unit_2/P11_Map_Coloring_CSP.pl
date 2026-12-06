@@ -1,5 +1,3 @@
-% Map coloring CSP with three colors and backtracking.
-
 color(red).
 color(green).
 color(blue).
@@ -20,8 +18,3 @@ map_coloring(Colors) :-
     different(C, D).
 
 different(X, Y) :- X \= Y.
-
-% Example queries:
-% ?- map_coloring(Colors).
-% ?- color(Color).
-% ?- adjacent(a, b).

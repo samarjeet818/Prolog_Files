@@ -1,5 +1,3 @@
-% A* search using f(N) = g(N) + h(N).
-
 edge(a, b, 1).
 edge(a, c, 3).
 edge(b, d, 3).
@@ -39,7 +37,3 @@ sort_states(States, Sorted) :-
 
 compare_states(Order, state(_, _, _, F1), state(_, _, _, F2)) :-
     compare(Order, F1, F2).
-
-% Example queries:
-% ?- a_star(a, g, Path, Cost).
-% ?- heuristic(c, Value).

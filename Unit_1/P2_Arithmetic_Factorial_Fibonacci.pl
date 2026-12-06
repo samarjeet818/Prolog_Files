@@ -1,5 +1,3 @@
-% Arithmetic, factorial, and Fibonacci operations.
-
 addition(A, B, Result) :- Result is A + B.
 subtraction(A, B, Result) :- Result is A - B.
 multiplication(A, B, Result) :- Result is A * B.
@@ -23,8 +21,3 @@ fibonacci(N, Result) :-
     fibonacci(First, FirstResult),
     fibonacci(Second, SecondResult),
     Result is FirstResult + SecondResult.
-
-% Example queries:
-% ?- addition(10, 5, Result).
-% ?- factorial(5, Result).
-% ?- fibonacci(7, Result).

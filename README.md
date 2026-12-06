@@ -1,6 +1,6 @@
 # AI/ML Prolog Practicals
 
-This repository contains simple Prolog programs for AI and machine-learning practicals. The programs are written for learning and practical-exam purposes.
+This repository contains simple Prolog and Python programs for AI and machine-learning practicals. The programs are written for learning and practical-exam purposes.
 
 ## Unit 1
 
@@ -20,6 +20,24 @@ This repository contains simple Prolog programs for AI and machine-learning prac
 11. **P11 Map Coloring CSP** - Solves map coloring with three colors using constraints and backtracking.
 12. **P12 N-Queens** - Solves the N-Queens problem using permutations and constraint checking.
 
+## Unit 3
+
+13. **P13 Blocks World** - Represents `on`, `clear`, and `on_table` facts and validates block-stacking states.
+14. **P14 Course Advisory** - Recommends elective courses from a student's interests and skills.
+15. **P15 Resolution and Unification** - Uses unification and resolution to prove a First Order Logic theorem.
+16. **P16 Semantic Network and Forward Chaining** - Represents knowledge as a graph and derives new facts with rules.
+17. **P17 Legal Eligibility Checker** - Determines voting, driving, and employment eligibility with rules.
+18. **P18 Fault Diagnosis Expert System** - Diagnoses common car faults using IF-THEN production rules.
+
+## Unit 4
+
+19. **P19 Bayes' Theorem** - Calculates conditional and posterior probability for a diagnostic scenario.
+20. **P20 Bayesian Network** - Computes joint and posterior probabilities for the Burglary-Alarm network.
+21. **P21 Confidence Values** - Calculates confidence factors for rule-based conclusions.
+22. **P22 Weather Prediction** - Predicts weather from humidity and temperature using probabilistic reasoning.
+23. **P23 Tic-Tac-Toe Min-Max** - Selects the best Tic-Tac-Toe move using Min-Max search.
+24. **P24 Alpha-Beta Pruning** - Compares Alpha-Beta Pruning with plain Min-Max on a game tree.
+
 ## Running With SWI-Prolog
 
 1. Install [SWI-Prolog](https://www.swi-prolog.org/Download.html).
@@ -38,4 +56,11 @@ Alternatively, run a file directly from a terminal:
 swipl -s Unit_1/P1_Knowledge_Base.pl
 ```
 
-Each program ends with example queries that can be entered after loading the file.
+## Running the Python Programs
+
+Unit 3 and Unit 4 programs require Python 3 and use only the standard library. Run a program from the repository root:
+
+```text
+python Unit_3/P13_Blocks_World.py
+python Unit_4/P23_Tic_Tac_Toe_Min_Max.py
+```

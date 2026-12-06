@@ -1,5 +1,3 @@
-% Simulated annealing with temperature and acceptance probability.
-
 :- use_module(library(random)).
 
 value(1, 2).
@@ -36,7 +34,3 @@ simulated_annealing(Current, Temperature, MinimumTemperature, Best) :-
             (Random =< Probability -> Chosen = Next ; Chosen = Current),
             NewTemperature is Temperature * 0.90,
             simulated_annealing(Chosen, NewTemperature, MinimumTemperature, Best))).
-
-% Example queries:
-% ?- simulated_annealing(1, 10.0, 0.1, Best).
-% ?- acceptance_probability(8, 5, 2.0, Probability).

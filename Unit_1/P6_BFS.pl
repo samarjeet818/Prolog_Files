@@ -1,5 +1,3 @@
-% Breadth-first search on an unweighted graph.
-
 edge(a, b).
 edge(a, c).
 edge(b, d).
@@ -26,8 +24,3 @@ reverse_path([], []).
 reverse_path([Head|Tail], Path) :-
     reverse_path(Tail, ReversedTail),
     append(ReversedTail, [Head], Path).
-
-% Example queries:
-% ?- bfs(a, f, Path).
-% ?- connected(a, b).
-% ?- bfs(a, e, Path).

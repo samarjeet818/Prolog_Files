@@ -1,5 +1,3 @@
-% Student marks and performance classification.
-
 marks(aman, 85, 78, 91).
 marks(riya, 72, 68, 75).
 marks(vikram, 42, 38, 45).
@@ -25,9 +23,3 @@ average_student(Student) :-
 fail_student(Student) :-
     marks(Student, First, Second, Third),
     (First < 40 ; Second < 40 ; Third < 40).
-
-% Example queries:
-% ?- total(aman, Total).
-% ?- average(neha, Average).
-% ?- topper(Student).
-% ?- fail_student(Student).

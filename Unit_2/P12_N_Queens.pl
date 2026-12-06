@@ -1,5 +1,3 @@
-% N-Queens using permutation and constraint checking.
-
 n_queens(N, Solution) :-
     range(1, N, Columns),
     permutation(Columns, Solution),
@@ -22,8 +20,3 @@ no_attack(Queen, [Other|Rest], Distance) :-
     abs(Queen - Other) =\= Distance,
     NextDistance is Distance + 1,
     no_attack(Queen, Rest, NextDistance).
-
-% Example queries:
-% ?- n_queens(4, Solution).
-% ?- n_queens(8, Solution).
-% ?- safe_queens([2, 4, 1, 3]).

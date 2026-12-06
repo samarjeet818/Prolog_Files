@@ -1,5 +1,3 @@
-% Hill-climbing search over integer values.
-
 value(1, 2).
 value(2, 5).
 value(3, 8).
@@ -32,8 +30,3 @@ best_neighbour([Next-NextValue|Rest], CurrentValue, Node, NodeValue, Best) :-
     (NextValue > NodeValue ->
         best_neighbour(Rest, CurrentValue, Next, NextValue, Best)
     ;   best_neighbour(Rest, CurrentValue, Node, NodeValue, Best)).
-
-% Example queries:
-% ?- hill_climb(1, Best).
-% ?- neighbour(3, Next).
-% ?- value(4, Score).

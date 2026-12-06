@@ -1,5 +1,3 @@
-% Greedy Best-First Search using heuristic values.
-
 edge(a, b).
 edge(a, c).
 edge(b, d).
@@ -53,7 +51,3 @@ reverse_path([], []).
 reverse_path([Head|Tail], Path) :-
     reverse_path(Tail, ReversedTail),
     append(ReversedTail, [Head], Path).
-
-% Example queries:
-% ?- greedy_best_first(a, g, Path).
-% ?- heuristic(c, Value).

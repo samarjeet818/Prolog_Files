@@ -1,5 +1,3 @@
-% Student-course knowledge base.
-
 student(aman).
 student(riya).
 student(vikram).
@@ -25,8 +23,3 @@ student_course(Student, Course) :-
 course_student(Course, Student) :-
     course(Course),
     enrolled(Student, Course).
-
-% Example queries:
-% ?- student_course(aman, Course).
-% ?- course_student(prolog, Student).
-% ?- enrolled(Student, ai).
