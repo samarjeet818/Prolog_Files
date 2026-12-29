@@ -38,6 +38,15 @@ This repository contains simple Prolog and Python programs for AI and machine-le
 23. **P23 Tic-Tac-Toe Min-Max** - Selects the best Tic-Tac-Toe move using Min-Max search.
 24. **P24 Alpha-Beta Pruning** - Compares Alpha-Beta Pruning with plain Min-Max on a game tree.
 
+## Unit 5
+
+25. **P25 Naive Bayes Classifier** - Classifies a small weather dataset using categorical Naive Bayes with Laplace smoothing.
+26. **P26 Min-Max Scaling and Standardization** - Normalizes attendance and internal assessment data with two common scaling methods.
+27. **P27 Exam Performance Prediction** - Predicts student performance from attendance and internal assessment scores using simple rules.
+28. **P28 Bias-Variance Tradeoff** - Compares training and validation error for models with different complexity.
+29. **P29 Confusion Matrix and Accuracy** - Calculates TP, TN, FP, FN, and accuracy from actual and predicted labels.
+30. **P30 Loan Approval Classifier** - Predicts loan approval with a distance-based classifier and reports precision, recall, and F1-score.
+
 ## Running With SWI-Prolog
 
 1. Install [SWI-Prolog](https://www.swi-prolog.org/Download.html).
@@ -63,4 +72,5 @@ Unit 3 and Unit 4 programs require Python 3 and use only the standard library. R
 ```text
 python Unit_3/P13_Blocks_World.py
 python Unit_4/P23_Tic_Tac_Toe_Min_Max.py
+python Unit_5/P25_Naive_Bayes_Classifier.py
 ```
